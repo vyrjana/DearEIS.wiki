@@ -1,4 +1,4 @@
 Welcome to the DearEIS wiki!
 
-- [Screenshots](Screenshots.md)
+- [Screenshots](Screenshots)
 - [API documentation](API-documentation.md)
