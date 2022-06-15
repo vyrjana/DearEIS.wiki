@@ -559,7 +559,10 @@ dict
 
 ## **deareis.PlotType**
 
-An enumeration.
+Types of plots:
+- NYQUIST
+- BODE_MAGNITUDE
+- BODE_PHASE
 
 ```python
 class PlotType(IntEnum):
