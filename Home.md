@@ -8,3 +8,5 @@ Welcome to the DearEIS wiki!
   - [Equivalent circuit fitting results](https://github.com/vyrjana/DearEIS/wiki/API-(circuit-fitting))
   - [Simulation results](https://github.com/vyrjana/DearEIS/wiki/API-(simulations))
   - [Plots](https://github.com/vyrjana/DearEIS/wiki/API-(plots))
+  - Plotting
+    - [matplotlib](https://github.com/vyrjana/DearEIS/wiki/API-(plot.mpl))
